@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça Henrique Pascoal, estudante de Análise e Desenvolvimento de Sistemas e entusiasta de tecnologia.">
+    <meta name="theme-color" content="#0b1020">
+    <title>Henrique Pascoal | Desenvolvedor em formação</title>
+    <link rel="icon" type="image/png" href="https://img.icons8.com/?size=100&id=K6FkUVH0GtOD&format=png&color=000000">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="cabecalho">
+        <a class="marca" href="#inicio" aria-label="Henrique Pascoal, início">
+            <span class="marca-icone" aria-hidden="true">&lt;/&gt;</span>
+            <span>henrique<span class="marca-destaque">.dev</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="menu-principal" class="menu" aria-label="Menu principal">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Aprendizado</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="tema-toggle" type="button" aria-label="Ativar tema claro" title="Alterar tema">
+            <span aria-hidden="true">☼</span>
+        </button>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero secao">
+            <div class="hero-conteudo revelar">
+                <p class="sobretitulo"><span class="status-ponto"></span> ESTUDANTE DE TECNOLOGIA</p>
+                <h1>Olá, eu sou<br><span>Henrique Pascoal.</span></h1>
+                <p class="hero-descricao">
+                    Estudante de Análise e Desenvolvimento de Sistemas, construindo minha jornada
+                    no desenvolvimento web e explorando o universo da tecnologia.
+                </p>
+                <div class="hero-acoes">
+                    <a class="botao botao-primario" href="#sobre">Conheça minha história <span aria-hidden="true">↘</span></a>
+                    <a class="botao botao-secundario" href="https://github.com/henriqueprc" target="_blank" rel="noopener noreferrer">
+                        GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <div class="hero-tags" aria-label="Áreas de interesse">
+                    <span>Desenvolvimento web</span>
+                    <span>Suporte técnico</span>
+                    <span>Infraestrutura</span>
+                </div>
+            </div>
+
+            <div class="hero-visual revelar">
+                <div class="foto-moldura">
+                    <img src="IMG_0408.jpeg" alt="Henrique estudando em seu computador" class="foto-perfil">
+                    <div class="foto-etiqueta">
+                        <span class="etiqueta-icone" aria-hidden="true">&lt;/&gt;</span>
+                        <span><strong>Aprendendo</strong><small>um passo de cada vez</small></span>
+                    </div>
+                </div>
+                <span class="hero-decoracao" aria-hidden="true">H.</span>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre secao revelar">
+            <div class="secao-cabecalho">
+                <p class="sobretitulo">UM POUCO SOBRE MIM</p>
+                <h2>Curiosidade que vira <span>conhecimento.</span></h2>
+            </div>
+            <div class="sobre-conteudo">
+                <p>
+                    Estou no início da minha jornada em tecnologia e gosto de entender como as coisas
+                    funcionam — desde uma página na web até os equipamentos e redes por trás dela.
+                </p>
+                <p>
+                    Atualmente curso Análise e Desenvolvimento de Sistemas e estudo programação,
+                    desenvolvimento web, suporte técnico, redes e infraestrutura.
+                </p>
+            </div>
+            <div class="sobre-destaques">
+                <div class="destaque-item">
+                    <span class="destaque-numero">01</span>
+                    <span>Aprender<br>fazendo</span>
+                </div>
+                <div class="destaque-item">
+                    <span class="destaque-numero">02</span>
+                    <span>Curiosidade<br>por tecnologia</span>
+                </div>
+                <div class="destaque-item">
+                    <span class="destaque-numero">03</span>
+                    <span>Evolução<br>contínua</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="aprendizado secao">
+            <div class="secao-cabecalho revelar">
+                <p class="sobretitulo">NO MEU RADAR</p>
+                <h2>O que estou <span>aprendendo.</span></h2>
+                <p class="secao-descricao">Conhecimentos que estou desenvolvendo e colocando em prática.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card revelar">
+                    <span class="card-numero">01 / WEB</span>
+                    <div class="card-icone html-icone" aria-hidden="true">&lt;/&gt;</div>
+                    <h3>HTML</h3>
+                    <p>Estrutura e organização de páginas para a web.</p>
+                    <span class="card-status"><span></span> Em aprendizado</span>
+                </article>
+                <article class="card revelar">
+                    <span class="card-numero">02 / DESIGN</span>
+                    <div class="card-icone css-icone" aria-hidden="true">✳</div>
+                    <h3>CSS</h3>
+                    <p>Estilização, layouts responsivos e experiência visual.</p>
+                    <span class="card-status"><span></span> Em aprendizado</span>
+                </article>
+                <article class="card revelar">
+                    <span class="card-numero">03 / CÓDIGO</span>
+                    <div class="card-icone python-icone" aria-hidden="true">Py</div>
+                    <h3>Python</h3>
+                    <p>Lógica de programação e fundamentos de código.</p>
+                    <span class="card-status"><span></span> Em aprendizado</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="contato secao revelar">
+            <div class="contato-caixa">
+                <p class="sobretitulo">VAMOS NOS CONECTAR?</p>
+                <h2>Toda boa jornada começa com uma <span>conversa.</span></h2>
+                <p>Estou sempre aberto a trocar ideias, aprender e conhecer pessoas da área.</p>
+                <div class="contato-acoes">
+                    <a class="botao botao-primario" href="https://www.linkedin.com/in/henriqueadsdev" target="_blank" rel="noopener noreferrer">
+                        Me encontre no LinkedIn <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="botao botao-secundario" href="https://github.com/henriqueprc" target="_blank" rel="noopener noreferrer">
+                        Veja meu GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <a class="marca" href="#inicio">
+            <span class="marca-icone" aria-hidden="true">&lt;/&gt;</span>
+            <span>henrique<span class="marca-destaque">.dev</span></span>
+        </a>
+        <p>Feito com dedicação por Henrique Pascoal · 2026</p>
+        <a class="voltar-topo" href="#inicio">Voltar ao topo ↑</a>
+    </footer>
+</body>
+
+</html>
